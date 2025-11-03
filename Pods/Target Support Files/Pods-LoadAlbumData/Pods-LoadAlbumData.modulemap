@@ -1,0 +1,6 @@
+framework module Pods_LoadAlbumData {
+  umbrella header "Pods-LoadAlbumData-umbrella.h"
+
+  export *
+  module * { export * }
+}
